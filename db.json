@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "test@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "admin123"
+    },
+    {
+      "name": "shaham",
+      "email": "shahamsham05@gmail.com",
+      "password": "12345678",
+      "id": "OBdjD6LMBiE"
+    },
+    {
+      "name": "sinan",
+      "email": "sinan@gmail.com",
+      "password": "123456",
+      "id": "AR6-PVhMwIQ"
+    },
+    {
+      "name": "sinanpt",
+      "email": "sinana@gmail.com",
+      "password": "123456",
+      "id": "72fDdjqZvIo"
+    },
+    {
+      "name": "anas",
+      "email": "anas@gmail.com",
+      "password": "123456789",
+      "id": "lq3_4qYfVU8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
